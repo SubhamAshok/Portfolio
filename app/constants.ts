@@ -228,7 +228,7 @@ const constants = {
         { name: 'Azure', src: '/azure.png' },
         { name: 'Docker', src: '/docker.png' },
         { name: 'Kubernetes', src: '/kubernetes.png' },
-        { name: 'Git', src: '/Git.png' },
+        { name: 'Git', src: '/git.png' },
         { name: 'Next.js', src: '/nextjs.png' },
     ]
     
