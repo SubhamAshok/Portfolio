@@ -8,6 +8,14 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      colors: {
+        primary: 'var(--primary-color)',
+        secondary: 'var(--secondary-color)',
+        'text-main': 'var(--text-color)',
+        'card-bg': 'var(--card-background)',
+        'border-color': 'var(--border-color)',
+        'shadow-color': 'var(--shadow-color)',
+      },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
         "gradient-conic":

@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Subham A.'s Professional Portfolio
+
+## Project Overview
+
+This repository hosts the source code for Subham A.'s personal portfolio website. Developed as a modern, responsive single-page application, it serves as a digital showcase of professional experience, technical proficiencies, creative projects, and certifications. The site aims to provide a comprehensive overview of Subham's capabilities as a Fullstack Developer, offering an engaging user experience across various devices.
+
+## Key Features
+
+*   **Responsive Design:** Optimized for seamless viewing and interaction across desktops, tablets, and mobile devices, including a responsive navigation menu.
+*   **Dynamic Content:** Content for experiences, proficiencies, certifications, and creative projects is managed centrally via `app/constants.ts` for easy updates.
+*   **Resume Download:** A floating button provides quick access to download the professional CV.
+*   **Contact Form:** A functional contact form for direct communication, utilizing Resend API (configured securely via environment variables).
+*   **Professional & Engaging UI:** Built with modern web technologies to ensure a clean, intuitive, and visually appealing user interface.
+*   **Detailed Proficiencies:** Showcases a wide array of technical skills with interactive logos and hover effects.
+*   **Certifications Section:** Presents professional certifications in a clear, card-based layout, with links for verification where available.
+*   **Creative Projects:** A dedicated section for creative works from Behance, highlighting a well-rounded skillset.
+
+## Technologies Used
+
+*   **Framework:** [Next.js](https://nextjs.org/) (React Framework)
+*   **Language:** [TypeScript](https://www.typescriptlang.org/)
+*   **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+*   **UI Icons:** [React Icons](https://react-icons.github.io/react-icons/)
+*   **Email Service:** [Resend](https://resend.com/) (for contact form submissions)
+*   **Deployment:** [Vercel](https://vercel.com/) (recommended for Next.js applications)
 
 ## Getting Started
 
-First, run the development server:
+Follow these steps to set up and run the project locally.
+
+### Prerequisites
+
+*   Node.js (LTS version recommended)
+*   npm or Yarn
+
+### Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/your-username/your-repo-name.git # Replace with actual repo URL
+    cd porfolio # Navigate to the project directory if cloning the parent
+    ```
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
+
+### Environment Variables
+
+Create a `.env.local` file in the root of the project and add your Resend API key:
+
+```
+EMAIL_API_KEY=your_resend_api_key_here
+```
+
+**Note:** Ensure `.env.local` is listed in your `.gitignore` to prevent sensitive information from being committed.
+
+### Running the Development Server
 
 ```bash
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result. Changes you make will automatically reload the page.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+This application is optimized for deployment on [Vercel](https://vercel.com/).
 
-## Learn More
+1.  **Connect your GitHub repository** to Vercel.
+2.  Vercel will automatically detect the Next.js project and configure the build settings.
+3.  **Add `EMAIL_API_KEY` as an Environment Variable** in your Vercel project settings for Production and Preview environments.
 
-To learn more about Next.js, take a look at the following resources:
+For more details on Next.js deployment, refer to the [Next.js deployment documentation](https://nextjs.org/docs/deployment).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Feel free to reach out via the [contact form on the website](/contact) or connect through the social links provided.
