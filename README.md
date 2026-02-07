@@ -49,10 +49,12 @@ Follow these steps to set up and run the project locally.
 
 ### Environment Variables
 
-Create a `.env.local` file in the root of the project and add your Resend API key:
+Create a `.env.local` file in the root of the project and add the following environment variables:
 
 ```
 EMAIL_API_KEY=your_resend_api_key_here
+RESEND_FROM_EMAIL=your_verified_resend_from_email@example.com
+RESEND_TO_EMAIL=your_personal_email_to_receive_messages@example.com
 ```
 
 **Note:** Ensure `.env.local` is listed in your `.gitignore` to prevent sensitive information from being committed.
@@ -73,7 +75,10 @@ This application is optimized for deployment on [Vercel](https://vercel.com/).
 
 1.  **Connect your GitHub repository** to Vercel.
 2.  Vercel will automatically detect the Next.js project and configure the build settings.
-3.  **Add `EMAIL_API_KEY` as an Environment Variable** in your Vercel project settings for Production and Preview environments.
+3.  **Add Environment Variables** in your Vercel project settings for Production and Preview environments. You will need to add:
+    *   `EMAIL_API_KEY`
+    *   `RESEND_FROM_EMAIL`
+    *   `RESEND_TO_EMAIL`
 
 For more details on Next.js deployment, refer to the [Next.js deployment documentation](https://nextjs.org/docs/deployment).
 
